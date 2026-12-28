@@ -10,15 +10,24 @@ This account is an independent engineering sandbox built on personal hardware us
 
 ### Selected Prototypes (`labs`)
 
-| Project | Domain | Architecture | Links |
-| :--- | :--- | :--- | :--- |
-| **Kerf 54N1** | Multi-Agent CAD & Build Log | 25 role-scoped AI agents + 1 orchestrator; overnight parametric 3D CAD run + human sponsor revision; logged rule checks, BOM & 3D model *(~80 MB desktop replay)* | [Replay](https://clintbrownpm.github.io/labs/Coffee/KERF_GRINDER_STORY_STANDALONE.html) · [Code](https://github.com/ClintBrownPM/labs/tree/main/Coffee) |
-| **DatumTrace** | Freight Telemetry Diagnostics | Aerospace & semiconductor chain-of-custody verification; deterministic 2,500-record dataset; keyless OSM/Leaflet shock, tilt, vibration & humidity overlays | [Demo](https://clintbrownpm.github.io/labs/Logistics/DatumTrace%20%E2%80%94%20Pre-Acceptance%20Cargo%20Diagnostics.html) · [Code](https://github.com/ClintBrownPM/labs/tree/main/Logistics) |
-| **Pizza Delivery Speed Probability** | Stochastic ETA & Fallbacks | Monte Carlo simulation, OSRM routing, 24-hour demand curve, traffic multipliers, live London TfL & weather feeds with static fallback pipelines | [Demo](https://clintbrownpm.github.io/labs/pizza-delivery/) · [Code](https://github.com/ClintBrownPM/labs/tree/main/pizza-delivery) |
+
+| # | Project | Domain | Live Build | Folder |
+| :--- | :--- | :--- | :--- | :--- |
+| 01 | **Kerf 54N1 — Autonomous Burr Grinder Design** | Multi-Agent CAD & Build Log (25 agents + orchestrator; ~80 MB desktop replay) | [Launch Replay](https://clintbrownpm.github.io/labs/Coffee/KERF_GRINDER_STORY_STANDALONE.html) | [`/Coffee`](./Coffee) |
+| 02 | **DatumTrace: Pre-Acceptance Cargo Diagnostics** | Freight Telemetry (2,500-record deterministic dataset, Leaflet / OSM) | [Launch Demo](https://clintbrownpm.github.io/labs/Logistics/DatumTrace%20%E2%80%94%20Pre-Acceptance%20Cargo%20Diagnostics.html) | [`/Logistics`](./Logistics) |
+| 03 | **Pizza Delivery Speed Probability** | Stochastic ETA & Fallbacks (Monte Carlo, OSRM, live TfL & weather + static fallback) | [Launch Demo](https://clintbrownpm.github.io/labs/pizza-delivery/) | [`/pizza-delivery`](./pizza-delivery) |
+| 04 | **TaxTools — UK Self Assessment Calculator** | Client-Side PDF Parser & Tax Engine (BDO payslips, P60s, Morgan Stanley / E*TRADE; local processing, TCGA 1992) | [Launch Tool](https://clintbrownpm.github.io/labs/TaxTools/TaxTools.html) · [Explainer](https://clintbrownpm.github.io/labs/TaxTools/UK%20Tax%20Calculator%20%E2%80%94%20Explainer%20Video.html) | [`/TaxTools`](./TaxTools) |
 
 ---
 
 ### Links
 * **Portfolio:** [clintbrownpm.github.io/labs/projects.html](https://clintbrownpm.github.io/labs/projects.html)
+* **Website:** [clintbrown.co.uk](https://clintbrown.co.uk)
+* **LinkedIn:** [linkedin.com/in/clintbrown3d](https://www.linkedin.com/in/clintbrown3d)
+
+
+
+
+## Links
 * **Website:** [clintbrown.co.uk](https://clintbrown.co.uk)
 * **LinkedIn:** [linkedin.com/in/clintbrown3d](https://www.linkedin.com/in/clintbrown3d)
